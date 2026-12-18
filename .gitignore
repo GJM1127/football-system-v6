@@ -1,0 +1,15 @@
+# 大体积数据：可由脚本重建，不入库
+ext_hist.json
+dataset/
+raw_hist/
+rounds/*/raw/
+*.zip
+
+# 每端各自生成的清单与状态
+sync_manifest_local.json
+sync_manifest_cloud.json
+sync_status.txt
+
+# Python 缓存
+__pycache__/
+*.pyc
